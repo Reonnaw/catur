@@ -1,0 +1,404 @@
+[
+ {
+  "besaran": "RMSE orde 1",
+  "octave": 83.80535982151325,
+  "web": 83.80535982151328,
+  "selisih": 2.842170943040401e-14
+ },
+ {
+  "besaran": "Usia puncak orde 1",
+  "octave": 70,
+  "web": 70,
+  "selisih": 0
+ },
+ {
+  "besaran": "RMSE orde 2",
+  "octave": 39.496309466485386,
+  "web": 39.49630946648539,
+  "selisih": 7.105427357601002e-15
+ },
+ {
+  "besaran": "Usia puncak orde 2",
+  "octave": 41.59674839110708,
+  "web": 41.5967483911071,
+  "selisih": 2.1316282072803006e-14
+ },
+ {
+  "besaran": "RMSE orde 3",
+  "octave": 26.848062355283087,
+  "web": 26.84806235528309,
+  "selisih": 3.552713678800501e-15
+ },
+ {
+  "besaran": "Usia puncak orde 3",
+  "octave": 34.69771798045719,
+  "web": 34.697717980457426,
+  "selisih": 2.3447910280083306e-13
+ },
+ {
+  "besaran": "RMSE orde 4",
+  "octave": 26.449610138650986,
+  "web": 26.449610138650993,
+  "selisih": 7.105427357601002e-15
+ },
+ {
+  "besaran": "Usia puncak orde 4",
+  "octave": 35.229759939726755,
+  "web": 35.22975993972683,
+  "selisih": 7.815970093361102e-14
+ },
+ {
+  "besaran": "RMSE orde 5",
+  "octave": 21.086581389127407,
+  "web": 21.086581389127403,
+  "selisih": 3.552713678800501e-15
+ },
+ {
+  "besaran": "Usia puncak orde 5",
+  "octave": 32.782702222897704,
+  "web": 32.782702222897925,
+  "selisih": 2.2026824808563106e-13
+ },
+ {
+  "besaran": "RMSE orde 6",
+  "octave": 21.081833208836247,
+  "web": 21.08183320883624,
+  "selisih": 7.105427357601002e-15
+ },
+ {
+  "besaran": "Usia puncak orde 6",
+  "octave": 32.70191785221995,
+  "web": 32.70191785221971,
+  "selisih": 2.4158453015843406e-13
+ },
+ {
+  "besaran": "koefisien c5 (u)",
+  "octave": -0.000012512279032254032,
+  "web": -0.000012512279032251716,
+  "selisih": 2.315788077793257e-18
+ },
+ {
+  "besaran": "koefisien c4 (u)",
+  "octave": 0.00005789410897629663,
+  "web": 0.00005789410897628206,
+  "selisih": 1.4575742956352e-17
+ },
+ {
+  "besaran": "koefisien c3 (u)",
+  "octave": 0.02006918621870038,
+  "web": 0.02006918621869752,
+  "selisih": 2.858824288409778e-15
+ },
+ {
+  "besaran": "koefisien c2 (u)",
+  "octave": -0.2930154135300718,
+  "web": -0.2930154135300569,
+  "selisih": 1.4932499681208355e-14
+ },
+ {
+  "besaran": "koefisien c1 (u)",
+  "octave": -5.2084238723290674,
+  "web": -5.208423872328342,
+  "selisih": 7.256417688950023e-13
+ },
+ {
+  "besaran": "koefisien c0 (u)",
+  "octave": 1795.275582880371,
+  "web": 1795.275582880369,
+  "selisih": 2.0463630789890885e-12
+ },
+ {
+  "besaran": "f(7)",
+  "octave": 1486.36798465161,
+  "web": 1486.367984651603,
+  "selisih": 7.048583938740194e-12
+ },
+ {
+  "besaran": "f(15)",
+  "octave": 1602.732838204024,
+  "web": 1602.7328382040291,
+  "selisih": 5.229594535194337e-12
+ },
+ {
+  "besaran": "f(25)",
+  "octave": 1770.3430262021482,
+  "web": 1770.3430262021445,
+  "selisih": 3.637978807091713e-12
+ },
+ {
+  "besaran": "f(32.5)",
+  "octave": 1811.8149532510117,
+  "web": 1811.8149532510065,
+  "selisih": 5.229594535194337e-12
+ },
+ {
+  "besaran": "f(40)",
+  "octave": 1786.8715939687306,
+  "web": 1786.8715939687297,
+  "selisih": 9.094947017729282e-13
+ },
+ {
+  "besaran": "f(55)",
+  "octave": 1708.70527085761,
+  "web": 1708.705270857613,
+  "selisih": 2.9558577807620168e-12
+ },
+ {
+  "besaran": "f(70)",
+  "octave": 1636.6945480628735,
+  "web": 1636.6945480628774,
+  "selisih": 3.865352482534945e-12
+ },
+ {
+  "besaran": "GSS x*",
+  "octave": 32.78258275549612,
+  "web": 32.78258275549612,
+  "selisih": 0
+ },
+ {
+  "besaran": "GSS f(x*)",
+  "octave": 1811.8634339719686,
+  "web": 1811.8634339719633,
+  "selisih": 5.229594535194337e-12
+ },
+ {
+  "besaran": "GSS iterasi",
+  "octave": 21,
+  "web": 21,
+  "selisih": 0
+ },
+ {
+  "besaran": "GSS maks|selisih tabel a,b,c,d|",
+  "octave": 0,
+  "web": 0,
+  "selisih": 0
+ },
+ {
+  "besaran": "fminbnd x*",
+  "octave": 32.782693529722806,
+  "web": 32.782693529722906,
+  "selisih": 9.947598300641403e-14
+ },
+ {
+  "besaran": "fminbnd jumlah evaluasi",
+  "octave": 8,
+  "web": 8,
+  "selisih": 0
+ },
+ {
+  "besaran": "B1 x*",
+  "octave": 32.78258275549612,
+  "web": 32.78258275549612,
+  "selisih": 0
+ },
+ {
+  "besaran": "B1 evaluasi total",
+  "octave": 23,
+  "web": 23,
+  "selisih": 0
+ },
+ {
+  "besaran": "B2 x*",
+  "octave": 32.782693529722806,
+  "web": 32.782693529722906,
+  "selisih": 9.947598300641403e-14
+ },
+ {
+  "besaran": "B2 evaluasi total",
+  "octave": 8,
+  "web": 8,
+  "selisih": 0
+ },
+ {
+  "besaran": "B3 x*",
+  "octave": 32.78252242926156,
+  "web": 32.78252242926156,
+  "selisih": 0
+ },
+ {
+  "besaran": "B3 evaluasi total",
+  "octave": 22,
+  "web": 22,
+  "selisih": 0
+ },
+ {
+  "besaran": "B4 x*",
+  "octave": 32.78265964846966,
+  "web": 32.78265964846966,
+  "selisih": 0
+ },
+ {
+  "besaran": "B4 evaluasi total",
+  "octave": 50,
+  "web": 50,
+  "selisih": 0
+ },
+ {
+  "besaran": "B5 x*",
+  "octave": 32.78269212486547,
+  "web": 32.78269212489345,
+  "selisih": 2.7981172934232745e-11
+ },
+ {
+  "besaran": "B5 evaluasi total",
+  "octave": 9,
+  "web": 9,
+  "selisih": 0
+ },
+ {
+  "besaran": "B6 x*",
+  "octave": 32.78289794921875,
+  "web": 32.78289794921875,
+  "selisih": 0
+ },
+ {
+  "besaran": "B6 evaluasi total",
+  "octave": 17,
+  "web": 17,
+  "selisih": 0
+ },
+ {
+  "besaran": "B7 x*",
+  "octave": 32.782793738113085,
+  "web": 32.782793738113334,
+  "selisih": 2.4868995751603507e-13
+ },
+ {
+  "besaran": "B7 evaluasi total",
+  "octave": 9,
+  "web": 9,
+  "selisih": 0
+ },
+ {
+  "besaran": "B8 x*",
+  "octave": 32.782834670531734,
+  "web": 32.78283467053198,
+  "selisih": 2.4868995751603507e-13
+ },
+ {
+  "besaran": "B8 evaluasi total",
+  "octave": 6,
+  "web": 6,
+  "selisih": 0
+ },
+ {
+  "besaran": "B9 x*",
+  "octave": 32.782702222897704,
+  "web": 32.78270222289795,
+  "selisih": 2.4868995751603507e-13
+ },
+ {
+  "besaran": "B9 evaluasi total",
+  "octave": 8,
+  "web": 8,
+  "selisih": 0
+ },
+ {
+  "besaran": "B10 x*",
+  "octave": 32.78270223170448,
+  "web": 32.782702231704725,
+  "selisih": 2.4868995751603507e-13
+ },
+ {
+  "besaran": "B10 evaluasi total",
+  "octave": 9,
+  "web": 9,
+  "selisih": 0
+ },
+ {
+  "besaran": "B11 x*",
+  "octave": 32.783,
+  "web": 32.783,
+  "selisih": 0
+ },
+ {
+  "besaran": "B11 evaluasi total",
+  "octave": 20001,
+  "web": 20001,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (7)",
+  "octave": 1483.3,
+  "web": 1483.3,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (7)",
+  "octave": 1483.3,
+  "web": 1483.3,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (15)",
+  "octave": 1596.42,
+  "web": 1596.42,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (15)",
+  "octave": 1596.42,
+  "web": 1596.42,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (25)",
+  "octave": 1758.0914430141283,
+  "web": 1758.0914430141283,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (25)",
+  "octave": 1767.8573908885078,
+  "web": 1767.8573908885078,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (32.5)",
+  "octave": 1805.498213850523,
+  "web": 1805.498213850523,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (32.5)",
+  "octave": 1802.3302808713172,
+  "web": 1802.3302808713172,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (40)",
+  "octave": 1791.4841482454258,
+  "web": 1791.4841482454258,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (40)",
+  "octave": 1791.2724648278877,
+  "web": 1791.2724648278877,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (55)",
+  "octave": 1740.833052499409,
+  "web": 1740.833052499409,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (55)",
+  "octave": 1733.8468074259417,
+  "web": 1733.8468074259417,
+  "selisih": 0
+ },
+ {
+  "besaran": "Newton 9 simpul (70)",
+  "octave": 1676.9400000000019,
+  "web": 1676.9400000000019,
+  "selisih": 0
+ },
+ {
+  "besaran": "Spline natural 9 simpul (70)",
+  "octave": 1676.94,
+  "web": 1676.94,
+  "selisih": 0
+ }
+]

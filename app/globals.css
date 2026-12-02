@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-putri: #c7306b;
+  --color-putra: #2961b3;
+  --color-aksen: #ee8c21;
+  --color-plum: #3f1a4d;
+  --color-kertas: #faf7f4;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-kertas); color: #1f2937; }
+.angka { font-variant-numeric: tabular-nums; }
+input[type="range"] { accent-color: var(--color-putri); }
